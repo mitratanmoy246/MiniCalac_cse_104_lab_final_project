@@ -16,7 +16,7 @@ int bin_convert(int n);
 int main() {
     int choice;
     
-    do {
+    while(1) {
         printf("\n1. Basic Operations\n");
         printf("2. Scientific Functions\n");
         printf("3. Recursion Functions\n");
@@ -124,11 +124,12 @@ int main() {
         }
         else if(choice == 0) {
             printf("Thank you for using calculator\n");
+            break;
         }
         else {
             printf("Invalid choice. Please try again\n");
         }
-    } while(choice != 0);
+    }
     
     return 0;
 }
@@ -240,3 +241,4 @@ int bin_convert(int n) {
     printf("%d", n % 2);
     return 0;
 }
+
